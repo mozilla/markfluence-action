@@ -18,7 +18,7 @@ Recorded because it looked like one, and the inference was wrong.
 `mozilla/markfluence-action@*` is **not** on it. That reads like a blocker:
 GitHub documents local `./` and `$/` references as always permitted and says
 nothing about the `owner/repo@ref` form, and the allowlist names
-`mozilla/tf-actions/matrixify@main` and `mozilla-it/deploy-actions/...`
+`mozilla/tf-actions/matrixify@main` and `mozilla/deploy-actions/...`
 explicitly — which looks like evidence that each mozilla-owned action has to
 be listed.
 
